@@ -1,0 +1,27 @@
+[
+ {
+  "id": "s01",
+  "shots": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "voice_id": "5c8dc6a69c0b4edfb32634db6384bf34",
+  "model": "drama-3",
+  "text": "[energetic, playful YouTube storyteller, quick pace] This is you. A totally normal kid, on a totally normal street. You wake up. You brush your teeth. You walk to school. Three hundred and sixty five days a year. But today, something is different.",
+  "url": "https://platform.r2.fish.audio/tasks/2026-10-27/655211810e2c449eb635ae6ab783fddd.mp3",
+  "file": "vo/s01.wav"
+ },
+ {
+  "id": "s02",
+  "shots": [
+   5
+  ],
+  "voice_id": "5c8dc6a69c0b4edfb32634db6384bf34",
+  "model": "drama-3",
+  "text": "[energetic, playful YouTube storyteller, quick pace] Today, you can stop time.",
+  "url": "https://platform.r2.fish.audio/tasks/2026-10-27/97c56b2fc1b440d4b175dfcf31f54b81.mp3",
+  "file": "vo/s02.wav"
+ }
+]

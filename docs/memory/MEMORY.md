@@ -1,0 +1,6 @@
+- [IFOLOGY-style channel](project-ifology-style-channel.md) — IFOLOGY-look hero in a RED hoodie (since 2026-10-28), flat final/ folder, Remotion+Three engine, Python SFX, Fish voice
+- [Review-and-fix loop](feedback-review-and-fix-loop.md) — audit + independent reviewer BEFORE final render, then review the render; fix everything; 1080p final
+- [No camera snaps](feedback-no-camera-snaps.md) — never cut between near-identical framings ("a few pixels over"); flow instead; real angle changes are fine
+- [Voices](project-narrator-voice.md) — narrator Fish 'Warm Storyteller' 5c8dc6a6… drama-3 with a CALM direction (energetic/quick was too hyper); house male 'Teen' / female 'Sarah'
+- [Thumbnails via GPT Image 2.5](project-thumbnails-gpt-image.md) — 2D GPT Image thumbs, fish or chatgpt mode (fish now), locked 3 variants at 2K medium, only when a video is ~finished; red hoodie
+- [Fish Audio pending](project-fish-pending.md) — Fish MCP NOT connected at setup; run docs/FISH_SETUP.md the first time Fish tools appear

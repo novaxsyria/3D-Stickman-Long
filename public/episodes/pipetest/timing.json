@@ -1,0 +1,48 @@
+{
+ "fps": 30,
+ "total": 19.041,
+ "shots": [
+  {
+   "start": 0.3,
+   "dur": 5.03,
+   "section": 0
+  },
+  {
+   "start": 5.33,
+   "dur": 3.3,
+   "section": 0
+  },
+  {
+   "start": 8.63,
+   "dur": 3.46,
+   "section": 0
+  },
+  {
+   "start": 12.09,
+   "dur": 2.942,
+   "section": 0
+  },
+  {
+   "start": 15.032,
+   "dur": 1.2,
+   "section": null
+  },
+  {
+   "start": 16.232,
+   "dur": 2.809,
+   "section": 1
+  }
+ ],
+ "sections": [
+  {
+   "file": "episodes/pipetest/vo/s01.wav",
+   "start": 0.45,
+   "dur": 14.282
+  },
+  {
+   "file": "episodes/pipetest/vo/s02.wav",
+   "start": 16.382,
+   "dur": 1.959
+  }
+ ]
+}
